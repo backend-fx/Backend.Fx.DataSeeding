@@ -16,7 +16,6 @@
       Include="Microsoft.SourceLink.GitHub"
       Version="10.0.404"
       PrivateAssets="All"
-    />
   </ItemGroup>
 
   <ItemGroup>
